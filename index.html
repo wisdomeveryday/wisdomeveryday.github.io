@@ -3,124 +3,135 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wisdom Everyday — картки мудрості для друку</title>
-<meta name="description" content="Картки мудрості для друку 10×15 см: JPG + PDF, 300 dpi. 6 мов.">
+<title>Як подолати страх невдачі — 30-денна програма | Wisdom Everyday</title>
+<meta name="description" content="30-денна програма самодопомоги: 5 коротких уроків (відео і аудіо), щоденник практик на 30 днів, 10 карток практик і SOS-картка. 999 грн.">
 <meta name="theme-color" content="#1c140d">
 <link rel="icon" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<style>
+.price{display:inline-flex;flex-direction:column;border:1px solid var(--gold);border-radius:12px;padding:10px 18px;background:rgba(28,20,13,.6);margin:0 0 22px;line-height:1.25}
+.price b{color:var(--cream);font-weight:600;font-size:15px}
+.price i{font-style:normal;font-family:var(--serif);font-weight:700;font-size:34px;color:var(--gold2)}
+.lessons{max-width:760px;margin:28px auto 0;list-style:none;padding:0;counter-reset:l}
+.lessons li{counter-increment:l;display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:18px;color:var(--cream)}
+.lessons li:before{content:"Урок " counter(l);flex:none;width:76px;color:var(--gold);font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.ticks{list-style:none;padding:0;margin:0}
+.ticks li{padding:10px 0 10px 30px;position:relative;color:var(--soft);border-bottom:1px solid var(--line)}
+.ticks li:before{content:"✦";position:absolute;left:4px;color:var(--gold)}
+.xsell{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border:1px solid var(--line);border-radius:14px;padding:22px 24px;background:var(--bg2)}
+.xsell h3{font-family:var(--serif);font-size:28px;color:var(--cream);margin:0}
+.xsell p{margin:4px 0 0;color:var(--soft)}
+.btn-line{background:none;border:1px solid var(--gold);color:var(--gold2)}
+.disc{max-width:760px;margin:0 auto;font-size:14px;color:var(--muted)}
+@media (max-width:980px){.two{grid-template-columns:1fr}}
+.bundle{border:1px solid var(--gold);border-radius:16px;padding:26px 28px;background:var(--bg2);display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.bundle .kicker{margin:0 0 6px}
+.bundle h3{font-family:var(--serif);font-size:32px;color:var(--cream);margin:0 0 6px;line-height:1.1}
+.bundle p{margin:0;color:var(--soft)}
+.bundle .pr{text-align:center}
+.bundle .pr s{color:var(--muted);font-size:18px}
+.bundle .pr b{display:block;font-family:var(--serif);font-size:44px;color:var(--gold2);line-height:1.1;margin:2px 0 12px}
+@media (max-width:980px){.bundle{grid-template-columns:1fr;text-align:center}}
+</style>
 </head>
-<body data-page="home">
+<body>
 <header class="top">
   <div class="wrap top-in">
-    <a class="logo" id="logoLink" href="index.html">
-      <img src="assets/icon-192.png" alt="" width="38" height="38">
-      <span><b>Wisdom Everyday</b><small id="brandSub"></small></span>
-    </a>
-    <nav class="menu" id="menu"></nav>
-    <nav class="langs" id="langs" aria-label="Language"></nav>
+    <a class="logo" href="index.html"><img src="assets/icon-192.png" alt="" width="38" height="38"><span><b>Wisdom Everyday</b><small>Мудрість на кожен день</small></span></a>
+    <nav class="menu"><a class="on" href="index.html">Курс</a><a href="catalog.html">80 карток мудрості</a><a href="oferta.html">Оферта</a></nav>
   </div>
 </header>
 <main>
   <section class="hero">
     <div class="wrap hero-in">
       <div class="hero-txt">
-        <p class="kicker" id="kicker"></p>
-        <h1 id="heroTitle"></h1>
-        <p class="hero-sub" id="heroSub"></p>
-        <div id="heroPacks"></div>
-        <a class="btn btn-big" id="heroBtn" href="catalog.html"></a>
-        <ul class="meta" id="heroMeta"></ul>
+        <p class="kicker">30-денна програма самодопомоги</p>
+        <h1>Як подолати страх невдачі</h1>
+        <p class="hero-sub">Короткі уроки, щоденник і картки практик. Щодня 10–15 хвилин: помітити свій страх і зробити крок, навіть коли страшно.</p>
+        <div class="price"><b>Увесь курс</b><i>999 грн</i></div><br>
+        <a class="btn btn-big" href="#buy" data-buy="COURSE">Отримати курс</a>
+        <ul class="meta"><li>5 уроків</li><li>щоденник практик на 30 днів</li><li>10 карток практик</li><li>SOS-картка</li></ul>
       </div>
-      <div class="fan" id="fan"></div>
+      <div></div>
     </div>
   </section>
 
   <section class="sec">
     <div class="wrap">
-      <h2 class="h2" id="topTitle"></h2>
-      <p class="sub center" id="topSub"></p>
-      <div class="tops" id="tops"></div>
+      <h2 class="h2">Що всередині</h2>
+      <div class="uses">
+        <div class="use"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg><h3>5 відеоуроків</h3><p>По 3–4 хвилини — коротко і по суті.</p></div>
+        <div class="use"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/></svg><h3>5 аудіоуроків</h3><p>Ті самі уроки — слухати в дорозі.</p></div>
+        <div class="use"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h6M9 11h6M9 15h4"/></svg><h3>Щоденник практик на 30 днів</h3><p>Кожен день — завдання до уроку: записуєте свій страх і крок, який зробили. Для друку і цифровий.</p></div>
+        <div class="use"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="12" height="15" rx="1"/><path d="M8 3h11a1 1 0 0 1 1 1v14"/></svg><h3>10 карток практик</h3><p>На кожній — що зробити і чому це працює. Тримайте перед очима.</p></div>
+        <div class="use"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg><h3>SOS-картка</h3><p>Коли страшно прямо зараз. A5 і для телефону.</p></div>
+        <div class="use"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg><h3>«Почни тут»</h3><p>План проходження на 4 тижні.</p></div>
+      </div>
+      <ol class="lessons">
+        <li>Страх невдачі</li><li>Страх чужої думки</li><li>Страх помилитися</li><li>Як перестати відкладати</li><li>Діяти, навіть коли страшно</li>
+      </ol>
     </div>
   </section>
 
   <section class="sec sec-alt">
-    <div class="wrap d-teaser">
-      <div class="fan fan-diary" id="diaryFan"></div>
+    <div class="wrap two">
       <div>
-        <p class="kicker" id="diaryKicker"></p>
-        <h2 class="h2 h2-left" id="diaryTitle"></h2>
-        <p class="d-lead" id="diaryLead"></p>
-        <ul class="meta" id="diaryMeta"></ul>
-        <p><a class="btn btn-big" id="diaryBtn" href="diary.html"></a></p>
+        <h2 class="h2 h2-left">Для кого</h2>
+        <ul class="ticks"><li>Відкладаєте важливе, бо боїтеся, що не вийде</li><li>Зважаєте, що скажуть інші</li><li>Після помилки довго не можете почати знову</li></ul>
+      </div>
+      <div>
+        <h2 class="h2 h2-left">Як пройти</h2>
+        <ul class="ticks"><li>Відкрийте «Почни тут»</li><li>Подивіться урок дня</li><li>Виконайте практику з картки</li><li>Запишіть результат у щоденник практик — і так 30 днів</li></ul>
       </div>
     </div>
   </section>
 
-  <section class="sec sec-alt">
+  <section class="sec" id="buy">
     <div class="wrap">
-      <h2 class="h2" id="useTitle"></h2>
-      <div class="uses" id="uses"></div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="wrap">
-      <h2 class="h2" id="howTitle"></h2>
-      <ol class="steps" id="steps"></ol>
-    </div>
-  </section>
-
-  <section class="sec sec-alt">
-    <div class="wrap">
-      <h2 class="h2" id="printTitle"></h2>
-      <div class="specs" id="specs"></div>
-      <div class="print2" id="print2"></div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="wrap">
-      <h2 class="h2" id="catsTitle"></h2>
-      <div class="cat-tiles" id="catTiles"></div>
-      <p class="center"><a class="btn btn-big" id="catsBtn" href="catalog.html"></a></p>
+      <h2 class="h2">Як отримати курс</h2>
+      <ol class="steps steps3">
+        <li><b>Залишаєте email</b><span>І погоджуєтеся з офертою.</span></li>
+        <li><b>Оплачуєте 999 грн</b><span>За QR-кодом зі свого банку — на рахунок ФОП.</span></li>
+        <li><b>Отримуєте файли</b><span>Протягом 24 годин на пошту прийде лист із посиланням.</span></li>
+      </ol>
+      <p class="center" style="margin-top:36px"><a class="btn btn-big" href="#buy" data-buy="COURSE">Отримати курс — 999 грн</a></p>
     </div>
   </section>
 
   <section class="sec sec-alt">
-    <div class="wrap narrow">
-      <h2 class="h2" id="faqTitle"></h2>
-      <div class="faq" id="faq"></div>
+    <div class="wrap">
+      <div class="bundle">
+        <div><p class="kicker">Разом дешевше</p><h3>Курс + 80 карток мудрості</h3><p>Курс «Як подолати страх невдачі» і набір 80 карток для друку — один рахунок, один лист із файлами. Економія 199 грн.</p></div>
+        <div class="pr"><s>1398 грн</s><b>1199 грн</b><a class="btn btn-big" href="#buy" data-buy="BOTH">Замовити комплект</a></div>
+      </div>
+    </div>
+  </section>
+  <section class="sec sec-alt">
+    <div class="wrap">
+      <div class="xsell">
+        <div><h3>80 карток мудрості для друку</h3><p>Окремий товар · 399 грн</p></div>
+        <a class="btn btn-line" href="catalog.html">Переглянути картки</a>
+      </div>
     </div>
   </section>
 </main>
 <footer class="foot">
   <div class="wrap">
-    <p id="follow"></p>
-    <p id="contact"></p>
-    <p class="muted" id="rights"></p>
+    <p class="disc">Це навчальна програма для самостійної роботи, а не терапія. Якщо тривога сильно заважає жити — зверніться до фахівця.</p>
+    <p><a href="oferta.html">Договір оферти</a> · <a href="mailto:Forevor123@ukr.net">Forevor123@ukr.net</a></p>
+    <p class="muted">© 2026 Wisdom Everyday · Тексти й дизайн — Wisdom Everyday</p>
   </div>
 </footer>
 
-<div class="bar" id="bar" hidden>
-  <div class="wrap bar-in">
-    <div class="bar-txt"><b id="barCount"></b><span id="barSub"></span></div>
-    <button class="btn" id="barBtn"></button>
-  </div>
-</div>
-
 <dialog id="dlg">
-  <form method="dialog" class="dlg-close"><button aria-label="close">×</button></form>
+  <form method="dialog" class="dlg-close"><button aria-label="Закрити">×</button></form>
   <div id="dlgBody"></div>
 </dialog>
-
 <script src="config.js"></script>
 <script src="assets/i18n.js"></script>
-<script src="assets/texts.js"></script>
 <script src="assets/qrcode.js"></script>
-<script src="assets/app.js"></script>
+<script src="assets/shop.js"></script>
 </body>
 </html>

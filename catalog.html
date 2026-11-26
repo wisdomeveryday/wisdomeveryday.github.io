@@ -3,64 +3,138 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Каталог карток — Wisdom Everyday</title>
-<meta name="description" content="Картки мудрості для друку 10×15 см: JPG + PDF, 300 dpi. 6 мов.">
+<title>80 карток мудрості для друку | Wisdom Everyday</title>
+<meta name="description" content="80 карток мудрості для друку і телефону: JPG + PDF, 10×15 см, 300 dpi. 399 грн.">
 <meta name="theme-color" content="#1c140d">
 <link rel="icon" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<style>
+.price{display:inline-flex;flex-direction:column;border:1px solid var(--gold);border-radius:12px;padding:10px 18px;background:rgba(28,20,13,.6);margin:0 0 22px;line-height:1.25}
+.price b{color:var(--cream);font-weight:600;font-size:15px}
+.price i{font-style:normal;font-family:var(--serif);font-weight:700;font-size:34px;color:var(--gold2)}
+.lessons{max-width:760px;margin:28px auto 0;list-style:none;padding:0;counter-reset:l}
+.lessons li{counter-increment:l;display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:18px;color:var(--cream)}
+.lessons li:before{content:"Урок " counter(l);flex:none;width:76px;color:var(--gold);font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.ticks{list-style:none;padding:0;margin:0}
+.ticks li{padding:10px 0 10px 30px;position:relative;color:var(--soft);border-bottom:1px solid var(--line)}
+.ticks li:before{content:"✦";position:absolute;left:4px;color:var(--gold)}
+.xsell{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border:1px solid var(--line);border-radius:14px;padding:22px 24px;background:var(--bg2)}
+.xsell h3{font-family:var(--serif);font-size:28px;color:var(--cream);margin:0}
+.xsell p{margin:4px 0 0;color:var(--soft)}
+.btn-line{background:none;border:1px solid var(--gold);color:var(--gold2)}
+.disc{max-width:760px;margin:0 auto;font-size:14px;color:var(--muted)}
+@media (max-width:980px){.two{grid-template-columns:1fr}}
+.gh{font-family:var(--serif);color:var(--cream);font-size:26px;margin:26px 0 10px}
+.gh small{font-family:var(--sans);font-size:14px;color:var(--gold);margin-left:6px}
+.gal{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}
+.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:0 10px 22px -10px rgba(0,0,0,.8);background:#f6f1e6}
+.gal .more{display:flex;align-items:center;justify-content:center;aspect-ratio:2/3;border:1px solid var(--line);border-radius:3px;background:var(--bg2);text-align:center;font-family:var(--serif);font-size:30px;color:var(--gold2);line-height:1.1}
+.gal .more small{font-family:var(--sans);font-size:13px;color:var(--soft)}
+.gal figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:4px}
+.specs .spec b{font-size:26px}
+@media (max-width:980px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.bundle{border:1px solid var(--gold);border-radius:16px;padding:26px 28px;background:var(--bg2);display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.bundle .kicker{margin:0 0 6px}
+.bundle h3{font-family:var(--serif);font-size:32px;color:var(--cream);margin:0 0 6px;line-height:1.1}
+.bundle p{margin:0;color:var(--soft)}
+.bundle .pr{text-align:center}
+.bundle .pr s{color:var(--muted);font-size:18px}
+.bundle .pr b{display:block;font-family:var(--serif);font-size:44px;color:var(--gold2);line-height:1.1;margin:2px 0 12px}
+@media (max-width:980px){.bundle{grid-template-columns:1fr;text-align:center}}
+</style>
 </head>
-<body data-page="catalog">
+<body>
 <header class="top">
   <div class="wrap top-in">
-    <a class="logo" id="logoLink" href="index.html">
-      <img src="assets/icon-192.png" alt="" width="38" height="38">
-      <span><b>Wisdom Everyday</b><small id="brandSub"></small></span>
-    </a>
-    <nav class="menu" id="menu"></nav>
-    <nav class="langs" id="langs" aria-label="Language"></nav>
+    <a class="logo" href="index.html"><img src="assets/icon-192.png" alt="" width="38" height="38"><span><b>Wisdom Everyday</b><small>Мудрість на кожен день</small></span></a>
+    <nav class="menu"><a href="index.html">Курс</a><a class="on" href="catalog.html">80 карток мудрості</a><a href="oferta.html">Оферта</a></nav>
   </div>
 </header>
 <main>
-  <section class="hero hero-small">
-    <div class="wrap cat-head">
-      <h1 id="catTitle"></h1>
-      <p id="catLead"></p>
-      <div id="catPacks"></div>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-txt">
+        <p class="kicker">Мудрість на кожен день</p>
+        <h1>80 карток мудрості для друку</h1>
+        <p class="hero-sub">Короткі життєві правила про здоров'я, людей, сім'ю, гроші й мотивацію. Отримуєте файли — друкуєте вдома, у фотосалоні або гортаєте на телефоні.</p>
+        <div class="price"><b>Усі 80 карток</b><i>399 грн</i></div><br>
+        <a class="btn btn-big" href="#buy" data-buy="CARDS80">Отримати картки</a>
+        <ul class="meta"><li>80 карток</li><li>7 тем</li><li>10×15 см</li><li>JPG + PDF</li></ul>
+      </div>
+      <div></div>
     </div>
   </section>
-  <nav class="cats" id="cats"></nav>
-  <section class="wrap">
-    <div class="grid" id="grid"></div>
+
+  <section class="sec">
+    <div class="wrap">
+      <h2 class="h2">Усі картки набору</h2>
+      <p class="sub center">Тут — зменшені картки для перегляду. У наборі ви отримаєте світлі версії для друку у високій якості.</p>
+      <h3 class="gh">Здоров'я <small>17 карток</small></h3><div class="gal"><figure><img src="cards/ua/11.jpg" alt=""></figure><figure><img src="cards/ua/15.jpg" alt=""></figure><figure><img src="cards/ua/18.jpg" alt=""></figure><figure><img src="cards/ua/19.jpg" alt=""></figure><figure><img src="cards/ua/25.jpg" alt=""></figure><figure><img src="cards/ua/32.jpg" alt=""></figure><figure><img src="cards/ua/34.jpg" alt=""></figure><figure class="more"><span>+10<br><small>у наборі</small></span></figure></div><h3 class="gh">Мудрість про людей <small>14 карток</small></h3><div class="gal"><figure><img src="cards/ua/01.jpg" alt=""></figure><figure><img src="cards/ua/12.jpg" alt=""></figure><figure><img src="cards/ua/13.jpg" alt=""></figure><figure><img src="cards/ua/14.jpg" alt=""></figure><figure><img src="cards/ua/21.jpg" alt=""></figure><figure><img src="cards/ua/30.jpg" alt=""></figure><figure><img src="cards/ua/38.jpg" alt=""></figure><figure class="more"><span>+7<br><small>у наборі</small></span></figure></div><h3 class="gh">Закони життя <small>13 карток</small></h3><div class="gal"><figure><img src="cards/ua/06.jpg" alt=""></figure><figure><img src="cards/ua/07.jpg" alt=""></figure><figure><img src="cards/ua/24.jpg" alt=""></figure><figure><img src="cards/ua/27.jpg" alt=""></figure><figure><img src="cards/ua/31.jpg" alt=""></figure><figure><img src="cards/ua/36.jpg" alt=""></figure><figure><img src="cards/ua/50.jpg" alt=""></figure><figure class="more"><span>+6<br><small>у наборі</small></span></figure></div><h3 class="gh">Сім'я і стосунки <small>12 карток</small></h3><div class="gal"><figure><img src="cards/ua/03.jpg" alt=""></figure><figure><img src="cards/ua/05.jpg" alt=""></figure><figure><img src="cards/ua/08.jpg" alt=""></figure><figure><img src="cards/ua/16.jpg" alt=""></figure><figure><img src="cards/ua/20.jpg" alt=""></figure><figure><img src="cards/ua/22.jpg" alt=""></figure><figure><img src="cards/ua/26.jpg" alt=""></figure><figure class="more"><span>+5<br><small>у наборі</small></span></figure></div><h3 class="gh">Мотивація <small>11 карток</small></h3><div class="gal"><figure><img src="cards/ua/04.jpg" alt=""></figure><figure><img src="cards/ua/09.jpg" alt=""></figure><figure><img src="cards/ua/10.jpg" alt=""></figure><figure><img src="cards/ua/17.jpg" alt=""></figure><figure><img src="cards/ua/28.jpg" alt=""></figure><figure><img src="cards/ua/33.jpg" alt=""></figure><figure><img src="cards/ua/40.jpg" alt=""></figure><figure class="more"><span>+4<br><small>у наборі</small></span></figure></div><h3 class="gh">Гроші, дім, кар'єра <small>10 карток</small></h3><div class="gal"><figure><img src="cards/ua/23.jpg" alt=""></figure><figure><img src="cards/ua/29.jpg" alt=""></figure><figure><img src="cards/ua/42.jpg" alt=""></figure><figure><img src="cards/ua/46.jpg" alt=""></figure><figure><img src="cards/ua/54.jpg" alt=""></figure><figure><img src="cards/ua/55.jpg" alt=""></figure><figure><img src="cards/ua/62.jpg" alt=""></figure><figure class="more"><span>+3<br><small>у наборі</small></span></figure></div><h3 class="gh">Гумор <small>3 картки</small></h3><div class="gal"><figure><img src="cards/ua/02.jpg" alt=""></figure><figure><img src="cards/ua/35.jpg" alt=""></figure><figure><img src="cards/ua/57.jpg" alt=""></figure></div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt">
+    <div class="wrap">
+      <h2 class="h2">Що ви отримаєте</h2>
+      <div class="specs">
+        <div class="spec"><b>80 карток</b><span>по 7 темах</span></div>
+        <div class="spec"><b>10×15 см</b><span>формат фото</span></div>
+        <div class="spec"><b>300 dpi</b><span>чіткий друк</span></div>
+        <div class="spec"><b>JPG + PDF</b><span>для друку і для телефону</span></div>
+      </div>
+      <div class="print2" style="grid-template-columns:repeat(3,1fr)">
+        <div><h3>Вдома</h3><p>PDF — друкуйте на фотопапері 10×15, режим «без полів». Світлий фон економить фарбу.</p></div>
+        <div><h3>У фотосалоні</h3><p>JPG — віддайте як звичайні фото 10×15, це недорого.</p></div><div><h3>На телефоні</h3><p>JPG — відкривайте як фото, зберігайте в галерею і перечитуйте будь-коли.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="buy">
+    <div class="wrap">
+      <h2 class="h2">Як отримати картки</h2>
+      <ol class="steps steps3">
+        <li><b>Залишаєте email</b><span>І погоджуєтеся з офертою.</span></li>
+        <li><b>Оплачуєте 399 грн</b><span>За QR-кодом зі свого банку — на рахунок ФОП.</span></li>
+        <li><b>Отримуєте файли</b><span>Протягом 24 годин на пошту прийде лист із посиланням.</span></li>
+      </ol>
+      <p class="center" style="margin-top:36px"><a class="btn btn-big" href="#buy" data-buy="CARDS80">Отримати картки — 399 грн</a></p>
+    </div>
+  </section>
+
+  <section class="sec sec-alt">
+    <div class="wrap">
+      <div class="bundle">
+        <div><p class="kicker">Разом дешевше</p><h3>Курс + 80 карток мудрості</h3><p>Курс «Як подолати страх невдачі» і набір 80 карток для друку — один рахунок, один лист із файлами. Економія 199 грн.</p></div>
+        <div class="pr"><s>1398 грн</s><b>1199 грн</b><a class="btn btn-big" href="#buy" data-buy="BOTH">Замовити комплект</a></div>
+      </div>
+    </div>
+  </section>
+  <section class="sec sec-alt">
+    <div class="wrap">
+      <div class="xsell">
+        <div><h3>Курс «Як подолати страх невдачі»</h3><p>30-денна програма · 999 грн</p></div>
+        <a class="btn btn-line" href="index.html">Детальніше про курс</a>
+      </div>
+    </div>
   </section>
 </main>
 <footer class="foot">
   <div class="wrap">
-    <p id="follow"></p>
-    <p id="contact"></p>
-    <p class="muted" id="rights"></p>
+        <p><a href="oferta.html">Договір оферти</a> · <a href="mailto:Forevor123@ukr.net">Forevor123@ukr.net</a></p>
+    <p class="muted">© 2026 Wisdom Everyday · Тексти й дизайн — Wisdom Everyday</p>
   </div>
 </footer>
 
-<div class="bar" id="bar" hidden>
-  <div class="wrap bar-in">
-    <div class="bar-txt"><b id="barCount"></b><span id="barSub"></span></div>
-    <button class="btn" id="barBtn"></button>
-  </div>
-</div>
-
 <dialog id="dlg">
-  <form method="dialog" class="dlg-close"><button aria-label="close">×</button></form>
+  <form method="dialog" class="dlg-close"><button aria-label="Закрити">×</button></form>
   <div id="dlgBody"></div>
 </dialog>
-
 <script src="config.js"></script>
 <script src="assets/i18n.js"></script>
-<script src="assets/texts.js"></script>
 <script src="assets/qrcode.js"></script>
-<script src="assets/app.js"></script>
+<script src="assets/shop.js"></script>
 </body>
 </html>
