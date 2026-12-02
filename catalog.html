@@ -44,6 +44,17 @@
 .bundle .pr s{color:var(--muted);font-size:18px}
 .bundle .pr b{display:block;font-family:var(--serif);font-size:44px;color:var(--gold2);line-height:1.1;margin:2px 0 12px}
 @media (max-width:980px){.bundle{grid-template-columns:1fr;text-align:center}}
+.specs{grid-template-columns:repeat(5,1fr)!important}
+@media (max-width:980px){.specs{grid-template-columns:repeat(2,1fr)!important}}
+.diary{margin-top:34px;border:1px solid var(--gold);border-radius:16px;padding:26px 28px;background:var(--bg2);display:grid;grid-template-columns:1fr 1.25fr;gap:28px;align-items:center}
+.diary .kicker{margin:0 0 6px}
+.diary h3{font-family:var(--serif);font-size:30px;color:var(--cream);margin:0 0 10px;line-height:1.1}
+.diary p{margin:0 0 8px;color:var(--soft)}
+.dpics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.dpics figure{margin:0}
+.dpics img{width:100%;aspect-ratio:210/297;object-fit:cover;border-radius:3px;box-shadow:0 10px 22px -10px rgba(0,0,0,.8)}
+.dpics figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+@media (max-width:980px){.diary{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -62,7 +73,7 @@
         <p class="hero-sub">Короткі життєві правила про здоров'я, людей, сім'ю, гроші й мотивацію. Отримуєте файли — друкуєте вдома, у фотосалоні або гортаєте на телефоні. А ще — «Щоденник мудрості на кожен день» на 30 днів.</p>
         <div class="price"><b>80 карток + щоденник</b><i>399 грн</i></div><br>
         <a class="btn btn-big" href="#buy" data-buy="CARDS80">Отримати картки</a>
-        <ul class="meta"><li>80 карток</li><li>7 тем</li><li>10×15 см</li><li>JPG + PDF</li></ul>
+        <ul class="meta"><li>80 карток</li><li>7 тем</li><li>10×15 см</li><li>JPG + PDF</li><li>щоденник на 30 днів</li></ul>
       </div>
       <div></div>
     </div>
@@ -84,13 +95,15 @@
         <div class="spec"><b>10×15 см</b><span>формат фото</span></div>
         <div class="spec"><b>300 dpi</b><span>чіткий друк</span></div>
         <div class="spec"><b>JPG + PDF</b><span>для друку і для телефону</span></div>
+        <div class="spec"><b>30 днів</b><span>щоденник мудрості</span></div>
       </div>
       <div class="print2" style="grid-template-columns:repeat(3,1fr)">
         <div><h3>Вдома</h3><p>PDF — друкуйте на фотопапері 10×15, режим «без полів». Світлий фон економить фарбу.</p></div>
         <div><h3>У фотосалоні</h3><p>JPG — віддайте як звичайні фото 10×15, це недорого.</p></div><div><h3>На телефоні</h3><p>JPG — відкривайте як фото, зберігайте в галерею і перечитуйте будь-коли.</p></div>
       </div>
-      <div class="bundle" style="margin-top:34px;grid-template-columns:1fr">
-        <div><p class="kicker">У наборі також</p><h3>«Щоденник мудрості на кожен день»</h3><p>30 днів, щодня одна сторінка: мудрість дня, формула дії, питання для роздумів і місце для своїх записів. Без дат — починайте будь-коли. Дві версії PDF: для друку (A4) і для заповнення на телефоні чи планшеті.</p></div>
+      <div class="diary">
+        <div><p class="kicker">У наборі також</p><h3>«Щоденник мудрості на кожен день»</h3><p>30 днів, щодня одна сторінка: мудрість дня, формула дії, питання для роздумів і місце для своїх записів «А зі мною як?». Без дат — починайте будь-коли.</p><p>Дві версії PDF: для друку (A4, світла — економить фарбу) і для заповнення на телефоні чи планшеті.</p></div>
+        <div class="dpics"><figure><img src="assets/diary-preview/cover.jpg" alt="Обкладинка щоденника"><figcaption>Обкладинка</figcaption></figure><figure><img src="assets/diary-preview/day.jpg" alt="Сторінка дня"><figcaption>Сторінка дня</figcaption></figure><figure><img src="assets/diary-preview/day-print.jpg" alt="Сторінка дня для друку"><figcaption>Версія для друку</figcaption></figure></div>
       </div>
     </div>
   </section>
