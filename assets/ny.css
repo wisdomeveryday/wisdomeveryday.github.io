@@ -45,6 +45,10 @@ html:not(.ny-off) .reg{display:none!important}
 .ny-item h3{font-family:var(--serif);font-size:25px;line-height:1.15;color:var(--cream);margin:0 0 6px}
 .ny-item.ny-main h3{font-size:30px}
 .ny-item p{margin:0;color:var(--soft);font-size:16px}
+.ny-item.ny-n{align-items:center}
+.ny-num{flex:none;min-width:2.2ch;font-family:Inter,Arial,sans-serif;font-weight:800;font-size:clamp(64px,7vw,86px);line-height:.9;color:var(--gold2);letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums;text-align:center}
+.ny-n h3{font-size:28px}
+.ny-items>.ny-item:last-child{grid-column:1/-1}
 .ny-foot{color:var(--soft);margin:26px 0 0}
 .ny-left{color:var(--soft)}
 .ny-left b{color:var(--cream)}
@@ -63,5 +67,5 @@ html:not(.ny-off) .reg{display:none!important}
   .ny-new{grid-template-columns:1fr}
   .ny-card{grid-template-columns:110px 1fr}
 }
-@media (max-width:600px){.ny-sky{height:460px;background-size:auto 100%}.fir{width:170px;top:-20px}.fir.l{left:-50px}.fir.r{right:-50px}.ny-price s{font-size:20px}.ny-btn{width:100%}}
+@media (max-width:600px){.ny-item.ny-n{flex-direction:column;align-items:flex-start;gap:6px}.ny-num{text-align:left;font-size:72px}.ny-sky{height:460px;background-size:auto 100%}.fir{width:170px;top:-20px}.fir.l{left:-50px}.fir.r{right:-50px}.ny-price s{font-size:20px}.ny-btn{width:100%}}
 @media (prefers-reduced-motion:reduce){.bauble,.snow{animation:none}}
