@@ -9,6 +9,8 @@
 <link rel="icon" href="assets/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script>if(Date.now()>Date.parse("2026-12-31T23:59:59+02:00"))document.documentElement.classList.add("ny-off")</script>
+<link rel="stylesheet" href="assets/ny.css">
 <style>
 .price{display:inline-flex;flex-direction:column;border:1px solid var(--gold);border-radius:12px;padding:10px 18px;background:rgba(28,20,13,.6);margin:0 0 22px;line-height:1.25}
 .price b{color:var(--cream);font-weight:600;font-size:15px}
@@ -61,7 +63,7 @@
 <header class="top">
   <div class="wrap top-in">
     <a class="logo" href="index.html"><img src="assets/icon-192.png" alt="" width="38" height="38"><span><b>Wisdom Everyday</b><small>Мудрість на кожен день</small></span></a>
-    <nav class="menu"><a href="index.html">Курс</a><a class="on" href="catalog.html">80 карток мудрості</a><a href="oferta.html">Оферта</a></nav>
+    <nav class="menu"><a href="index.html">Курс</a><a class="on" href="catalog.html">Картки мудрості</a><a href="oferta.html">Оферта</a></nav>
   </div>
 </header>
 <main>
@@ -71,8 +73,10 @@
         <p class="kicker">Мудрість на кожен день</p>
         <h1>80 карток мудрості для друку <span style="display:block;font-size:.55em;color:var(--gold2);margin-top:8px">+ щоденник на 30 днів</span></h1>
         <p class="hero-sub">Короткі життєві правила про здоров'я, людей, сім'ю, гроші й мотивацію. Отримуєте файли — друкуєте вдома, у фотосалоні або гортаєте на телефоні. А ще — «Щоденник мудрості на кожен день» на 30 днів.</p>
-        <div class="price"><b>80 карток + щоденник</b><i>399 грн</i></div><br>
-        <a class="btn btn-big" href="#buy" data-buy="CARDS80">Отримати картки</a>
+        <div class="price reg"><b>80 карток + щоденник</b><i>399 грн</i></div><br class="reg">
+        <a class="btn btn-big reg" href="#buy" data-buy="CARDS80">Отримати картки</a>
+        <div class="price ny"><b>Новорічний пакет до 31.12: 110 карток + 30 карток практик + курс + щоденник</b><i>499 грн за все</i></div><br class="ny">
+        <a class="btn btn-big ny" href="#buy" data-buy="NY2026">Отримати новорічний пакет</a>
         <ul class="meta"><li>80 карток</li><li>7 тем</li><li>10×15 см</li><li>JPG + PDF</li><li>щоденник на 30 днів</li></ul>
       </div>
       <div></div>
@@ -110,17 +114,21 @@
 
   <section class="sec" id="buy">
     <div class="wrap">
-      <h2 class="h2">Як отримати картки</h2>
+      <p class="ny-note ny" style="margin-bottom:36px">✦ <b>До 31 грудня</b> картки продаються лише в новорічному пакеті: 110 карток мудрості (80 + 30 нових), 30 карток практик, курс «Як подолати страх невдачі» і щоденник — <b>усе за 499 грн</b>. Залишилось <b data-ny-left>…</b></p>
+      <h2 class="h2 reg">Як отримати картки</h2>
+      <h2 class="h2 ny">Як отримати новорічний пакет</h2>
       <ol class="steps steps3">
         <li><b>Залишаєте email</b><span>І погоджуєтеся з офертою.</span></li>
-        <li><b>Оплачуєте 399 грн</b><span>За QR-кодом зі свого банку — на рахунок ФОП.</span></li>
+        <li class="ny"><b>Оплачуєте 499 грн</b><span>За QR-кодом зі свого банку — на рахунок ФОП.</span></li>
+        <li class="reg"><b>Оплачуєте 399 грн</b><span>За QR-кодом зі свого банку — на рахунок ФОП.</span></li>
         <li><b>Отримуєте файли</b><span>Протягом 24 годин на пошту прийде лист із посиланням.</span></li>
       </ol>
-      <p class="center" style="margin-top:36px"><a class="btn btn-big" href="#buy" data-buy="CARDS80">Отримати картки — 399 грн</a></p>
+      <p class="center reg" style="margin-top:36px"><a class="btn btn-big" href="#buy" data-buy="CARDS80">Отримати картки — 399 грн</a></p>
+      <p class="center ny" style="margin-top:36px"><a class="btn btn-big" href="#buy" data-buy="NY2026">Отримати все за 499 грн</a></p>
     </div>
   </section>
 
-  <section class="sec sec-alt">
+  <section class="sec sec-alt reg">
     <div class="wrap">
       <div class="bundle">
         <div><p class="kicker">Разом дешевше</p><h3>Курс + 80 карток мудрості + щоденник на 30 днів</h3><p>Курс «Як подолати страх невдачі» і набір 80 карток для друку зі щоденником мудрості — один рахунок, один лист із файлами. Економія 199 грн.</p></div>
@@ -128,7 +136,7 @@
       </div>
     </div>
   </section>
-  <section class="sec sec-alt">
+  <section class="sec sec-alt reg">
     <div class="wrap">
       <div class="xsell">
         <div><h3>Курс «Як подолати страх невдачі»</h3><p>30-денна програма · 999 грн</p></div>
@@ -152,5 +160,6 @@
 <script src="assets/i18n.js"></script>
 <script src="assets/qrcode.js"></script>
 <script src="assets/shop.js"></script>
+<script src="assets/ny.js"></script>
 </body>
 </html>
